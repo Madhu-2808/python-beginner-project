@@ -1,19 +1,16 @@
 # Python Beginner Projects
 
-Welcome to my Python learning repository!
+Hi! I'm Madhulatha.
 
-## About Me
-I am a B.Tech Artificial Intelligence and Data Science graduate.
+B.Tech Artificial Intelligence and Data Science Graduate.
+
+I'm learning Python and building beginner-friendly projects.
 
 ## Skills
 - Python
 - SQL
 - Data Analytics
-- Artificial Intelligence
-
-## Projects
-1. Hello GitHub - My first Python program.
+- Basic AI & ML
 
 ## Goal
-Building practical projects and improving my programming skills.# python-beginner-project
-My python learning projects
+To build real-world projects and improve my technical skills.
